@@ -83,13 +83,32 @@ namespace PRG182_Budget_Tracker
                     break;
 
                 Console.ReadLine();
-            }
-        }
+            
+	    }
+            
+	    // Method for adding income to Income List
+	    static void AddIncome()
+	    {
 
-	// Method used to add income to the list of incomes.
-	static void AddIncome()
-	{
+	    }
 
+	    // Method for adding expense to Expenses List
+	    static void AddExpense()
+	    {
+
+	    }
+
+	    // Method for viewing summaries of data
+	    static void ViewSummary()
+	    {
+
+	    }
+
+	    // Method for viewing transactions()
+	    static void ViewTransaction()
+	    {
+
+	    }
 	}
     }
 }
