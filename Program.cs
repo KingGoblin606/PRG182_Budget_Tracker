@@ -97,6 +97,22 @@ namespace PRG182_Budget_Tracker
             Console.WriteLine($"Income of {amount:C} added successfully!");
         
         }
+        
+        static void AddExpense()
+        {
+            
+        }
+
+        static void ViewTransactions()
+        {
+        }
+
+        static void SearchTransactions()
+        {
+        }
+        static void ViewSummary()
+        {
+        } 
 
         static void Main(string[] args)
         {
