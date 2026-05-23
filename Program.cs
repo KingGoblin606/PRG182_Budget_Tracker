@@ -85,5 +85,11 @@ namespace PRG182_Budget_Tracker
                 Console.ReadLine();
             }
         }
+
+	// Method used to add income to the list of incomes.
+	static void AddIncome()
+	{
+
+	}
     }
 }
